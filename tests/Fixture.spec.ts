@@ -38,7 +38,7 @@ test("get the url", async ({page}) => {
 })
 
 //page.screenshot()
-test.only("screenshot", async ({page}) => {
+test("screenshot", async ({page}) => {
     await page.goto("https://chatgpt.com/c/6a7f28d5-8b38-83ee-99da-fdb9e7da0b73")
     await page.waitForTimeout(3000)
     await page.screenshot({path: "screenshot/ss1.png"})
